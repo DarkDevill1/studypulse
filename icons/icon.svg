@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Open book silhouette -->
+  <path d="M116 164c0-18 14-32 32-32h56c24 0 42 12 52 28 10-16 28-28 52-28h56c18 0 32 14 32 32v176c0 18-14 32-32 32h-56c-22 0-38 10-52 24-14-14-30-24-52-24h-56c-18 0-32-14-32-32V164z" fill="url(#accent)" opacity="0.96"/>
+  <!-- Spine crease -->
+  <path d="M256 160v232" stroke="#4F46E5" stroke-width="10" stroke-linecap="round" opacity="0.35"/>
+  <!-- Study Pulse heartbeat line across the book -->
+  <path d="M138 258h54l22-52 30 98 28-72 18 26h84" fill="none" stroke="#4F46E5" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Glowing pulse dot -->
+  <circle cx="374" cy="258" r="14" fill="#0D9488"/>
+</svg>

@@ -1,0 +1,52 @@
+{
+  "name": "StudyPulse — University Study Planner",
+  "short_name": "StudyPulse",
+  "description": "Offline-first university study planner with automatic study plans, missed-session rescheduling, focus timer, spaced-repetition flashcards, notes, GPA calculator, and attendance tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B1120",
+  "theme_color": "#4F46E5",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start Focus Timer",
+      "short_name": "Focus",
+      "url": "./#focus",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Study Plan",
+      "short_name": "Plan",
+      "url": "./#schedule/plan",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Review Flashcards",
+      "short_name": "Cards",
+      "url": "./#tools/flashcards",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

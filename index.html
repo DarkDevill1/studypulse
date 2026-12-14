@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>StudyPulse — Offline University Study Planner</title>
+  <meta name="description" content="Offline-first university study planner with automatic scheduling, missed-session rescheduling, focus timer, SM-2 flashcards, notes, GPA calculator, and attendance tracker. English & Arabic RTL.">
+  <meta name="theme-color" content="#4F46E5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/views.css">
+</head>
+<body>
+  <a href="#app-main" class="skip-link">Skip to main content</a>
+  <div class="app-shell">
+    <aside id="app-sidebar" class="sidebar" aria-label="Sidebar"></aside>
+
+    <div class="main-area">
+      <header id="app-header" class="top-header"></header>
+      <main id="app-main" class="view-container" tabindex="-1"></main>
+    </div>
+
+    <nav id="app-bottom-nav" class="bottom-nav" aria-label="Bottom navigation"></nav>
+  </div>
+
+  <div id="modal-backdrop" class="modal-backdrop" hidden></div>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

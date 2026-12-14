@@ -1,0 +1,191 @@
+/* StudyPulse Design System Tokens — Light & Dark Themes, RTL-ready */
+
+:root {
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Arabic', 'Cairo', 'Tajawal', Tahoma, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Light Theme Palette (WCAG AA contrast verified) */
+  --bg: #F4F6FB;
+  --surface: #FFFFFF;
+  --surface-alt: #EEF2F9;
+  --surface-hover: #E6ECF6;
+  --border: #DCE3F0;
+  --border-strong: #C3CDE0;
+
+  --text: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #5B6B82;
+
+  --primary: #4F46E5;
+  --primary-hover: #4338CA;
+  --primary-soft: rgba(79, 70, 229, 0.12);
+  --primary-text: #FFFFFF;
+
+  --accent: #0F766E;
+  --accent-soft: rgba(15, 118, 110, 0.14);
+
+  --success: #047857;
+  --success-soft: rgba(4, 120, 87, 0.13);
+  --warning: #B45309;
+  --warning-soft: rgba(217, 119, 6, 0.16);
+  --danger: #B91C1C;
+  --danger-soft: rgba(220, 38, 38, 0.13);
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 999px;
+
+  --header-h: 58px;
+  --bottom-nav-h: 64px;
+  --sidebar-w: 248px;
+
+  --heat-0: #E8EEF7;
+  --heat-1: #C7D2FE;
+  --heat-2: #818CF8;
+  --heat-3: #4F46E5;
+  --heat-4: #312E81;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0B1120;
+  --surface: #131C31;
+  --surface-alt: #1B2742;
+  --surface-hover: #243354;
+  --border: #253453;
+  --border-strong: #374C75;
+
+  --text: #F1F5F9;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+
+  --primary: #6366F1;
+  --primary-hover: #818CF8;
+  --primary-soft: rgba(99, 102, 241, 0.22);
+  --primary-text: #FFFFFF;
+
+  --accent: #14B8A6;
+  --accent-soft: rgba(20, 184, 166, 0.2);
+
+  --success: #10B981;
+  --success-soft: rgba(16, 185, 129, 0.2);
+  --warning: #F59E0B;
+  --warning-soft: rgba(245, 158, 11, 0.2);
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.2);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 20px 44px rgba(0, 0, 0, 0.55);
+
+  --heat-0: #1B2742;
+  --heat-1: #312E81;
+  --heat-2: #4338CA;
+  --heat-3: #6366F1;
+  --heat-4: #A5B4FC;
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--primary);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  inset-inline-start: 12px;
+  z-index: 200;
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  background: var(--primary);
+  color: var(--primary-text);
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--shadow-lg);
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+.icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
