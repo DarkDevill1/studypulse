@@ -46,7 +46,9 @@ npm test
 
 ## Screenshots
 
-<!-- TODO: add dashboard / schedule / flashcards screenshots -->
+| Dashboard | Schedule | Flashcards | Focus Timer |
+|---|---|---|---|
+| ![Dashboard](screenshots/dashboard.png) | ![Schedule](screenshots/schedule.png) | ![Flashcards](screenshots/flashcards.png) | ![Focus Timer](screenshots/focus.png) |
 
 ## Project docs
 
