@@ -46,9 +46,23 @@ npm test
 
 ## Screenshots
 
-| Dashboard | Schedule | Flashcards | Focus Timer |
-|---|---|---|---|
-| ![Dashboard](screenshots/dashboard.png) | ![Schedule](screenshots/schedule.png) | ![Flashcards](screenshots/flashcards.png) | ![Focus Timer](screenshots/focus.png) |
+Real screens from the app on a phone-sized viewport, using the sample semester.
+
+**Dashboard** — next-exam countdown, streak, cards due, and today's auto-generated study plan.
+
+![StudyPulse dashboard](screenshots/dashboard.png)
+
+**Study Plan** — sessions generated around your timetable, with missed ones rescheduled automatically.
+
+![StudyPulse study plan](screenshots/schedule.png)
+
+**Flashcards** — SM-2 review with flip, rating buttons, and the next interval shown on each rating.
+
+![StudyPulse flashcards review](screenshots/flashcards.png)
+
+**Focus Timer** — Pomodoro, break, custom, and stopwatch modes with study-time stats.
+
+![StudyPulse focus timer](screenshots/focus.png)
 
 ## Project docs
 
